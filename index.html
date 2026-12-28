@@ -97,7 +97,7 @@ details p{margin:0 0 22px;max-width:700px;font-size:15.5px;line-height:1.7;color
 .ex{border-top:1px solid var(--rule)}.ex div{padding:16px 0;border-bottom:1px solid var(--rule)}.ex b{font:600 15px var(--fu);display:block}.ex span{font:13px var(--fu);color:var(--soft)}
 .nl{max-width:640px;margin:0 auto;text-align:center;padding:48px 36px;border:1px solid var(--acc);border-radius:4px;background:var(--panel)}
 .nl form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.nl .in{max-width:300px;margin:0}
-#ct2{text-align:center}.mail{font:600 clamp(24px,4vw,42px) var(--fd);border-bottom:2px solid var(--acc);overflow-wrap:anywhere}
+#ct2{text-align:center}.mail{font:600 clamp(20px,6vw,30px) var(--fd);border-bottom:2px solid var(--acc);overflow-wrap:anywhere}
 .ln{display:flex;gap:22px;justify-content:center;margin-top:24px;font:500 15px var(--fu)}.ln a:hover{color:var(--acc)}
 footer{padding:54px 0 30px}.fg{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;padding-bottom:28px;border-bottom:1px solid var(--rule)}
 footer p{font-size:13.5px;line-height:1.65;color:var(--soft);margin:8px 0 0}.fb{padding-top:20px;font:10.5px/1.7 var(--fm);color:var(--soft)}
@@ -117,18 +117,18 @@ footer p{font-size:13.5px;line-height:1.65;color:var(--soft);margin:8px 0 0}.fb{
 <div class="tick" aria-label="Indicadores económicos en vivo"><div id="trk"></div></div>
 <header><div class="wrap hi">
  <a class="logo" href="#inicio">Dato<em>nomía</em></a>
- <nav aria-label="Principal"><a href="#tablero">Tablero</a><a href="#herramientas">Herramientas</a><a href="#publicaciones">Publicaciones</a><a href="#sitio">El sitio</a></nav>
+ <nav aria-label="Principal"><a href="#tablero">Tablero</a><a href="#herramientas">Herramientas</a><a href="#publicaciones">Publicaciones</a></nav>
  <div class="hr"><button class="tg" id="tg" type="button" aria-label="Cambiar tema">Oscuro</button><a class="btn s btn-nav" href="#contacto">Contacto</a></div>
 </div></header>
 <div class="strip"><div class="wrap">
  <div class="sid"><div class="av" aria-hidden="true">MI</div><div><b>Marcos J. Ibáñez</b><span>Economista · Macroeconomía · Finanzas · Datos</span></div></div>
- <nav><a href="#recursos">Fuentes</a><a href="#contacto">Contacto</a></nav>
+ <nav><a href="#contacto">Contacto</a></nav>
 </div></div>
 
 <button class="mb" id="mb" type="button" aria-label="Abrir menú">☰</button>
 <div class="ov"></div>
 <aside class="drw" aria-label="Menú"><h4>Datonomía</h4>
- <a href="#tablero">Tablero de indicadores</a><a href="#herramientas">Herramientas</a><a href="#publicaciones">Publicaciones</a><a href="#recursos">Recursos y fuentes</a><a href="#sitio">Sobre este sitio</a><a href="#newsletter">Newsletter</a><a href="#contacto">Contacto</a>
+ <a href="#tablero">Tablero de indicadores</a><a href="#herramientas">Herramientas</a><a href="#publicaciones">Publicaciones</a><a href="#newsletter">Newsletter</a><a href="#contacto">Contacto</a>
 </aside>
 
 <main>
@@ -184,7 +184,7 @@ footer p{font-size:13.5px;line-height:1.65;color:var(--soft);margin:8px 0 0}.fb{
 <section id="contacto"><div class="wrap" id="ct2">
  <div class="sh" style="justify-content:center"><h2 class="st">Contacto</h2></div>
  <a class="mail" data-l="email" data-show href="#">Escribime</a>
- <div class="ln"><a data-l="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a><a data-l="github" href="#" target="_blank" rel="noopener">GitHub</a><a data-l="cv" href="#" target="_blank" rel="noopener">CV (PDF)</a></div>
+ <div class="ln"><a data-l="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a></div>
 </div></section>
 </main>
 
@@ -196,7 +196,7 @@ footer p{font-size:13.5px;line-height:1.65;color:var(--soft);margin:8px 0 0}.fb{
 
 <script>
 // Completá estos datos. Lo que quede vacío oculta su botón o enlace.
-var C={email:'ibzmarcos@gmail.com',linkedin:'',github:'https://github.com/ibzmarcos',cv:'cv.pdf'};
+var C={email:'ibzmarcos@gmail.com',linkedin:'https://www.linkedin.com/in/ibzmarcos/',github:'https://github.com/ibzmarcos',cv:'cv.pdf'};
 // Publicaciones: agregá objetos {fecha:'12 nov 2026',seccion:'Economía',titulo:'…',url:'https://…'}
 var PUBS=[];
 // Newsletter: pegá acá el endpoint de Formspree (https://formspree.io/f/xxxx) o de Buttondown. Vacío = la sección se oculta.
