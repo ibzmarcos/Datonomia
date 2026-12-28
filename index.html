@@ -117,18 +117,18 @@ footer p{font-size:13.5px;line-height:1.65;color:var(--soft);margin:8px 0 0}.fb{
 <div class="tick" aria-label="Indicadores económicos en vivo"><div id="trk"></div></div>
 <header><div class="wrap hi">
  <a class="logo" href="#inicio">Dato<em>nomía</em></a>
- <nav aria-label="Principal"><a href="#tablero">Tablero</a><a href="#herramientas">Herramientas</a><a href="#agenda">Agenda</a><a href="#publicaciones">Publicaciones</a><a href="#glosario">Glosario</a><a href="#sitio">El sitio</a><a href="#sobre">Sobre mí</a></nav>
+ <nav aria-label="Principal"><a href="#tablero">Tablero</a><a href="#herramientas">Herramientas</a><a href="#publicaciones">Publicaciones</a><a href="#sitio">El sitio</a></nav>
  <div class="hr"><button class="tg" id="tg" type="button" aria-label="Cambiar tema">Oscuro</button><a class="btn s btn-nav" href="#contacto">Contacto</a></div>
 </div></header>
 <div class="strip"><div class="wrap">
  <div class="sid"><div class="av" aria-hidden="true">MI</div><div><b>Marcos J. Ibáñez</b><span>Economista · Macroeconomía · Finanzas · Datos</span></div></div>
- <nav><a href="#sobre">Perfil profesional</a><a href="#recursos">Fuentes</a><a href="#contacto">Contacto</a></nav>
+ <nav><a href="#recursos">Fuentes</a><a href="#contacto">Contacto</a></nav>
 </div></div>
 
 <button class="mb" id="mb" type="button" aria-label="Abrir menú">☰</button>
 <div class="ov"></div>
 <aside class="drw" aria-label="Menú"><h4>Datonomía</h4>
- <a href="#tablero">Tablero de indicadores</a><a href="#herramientas">Herramientas</a><a href="#agenda">Agenda de datos</a><a href="#publicaciones">Publicaciones</a><a href="#glosario">Glosario</a><a href="#recursos">Recursos y fuentes</a><a href="#sitio">Sobre este sitio</a><a href="#sobre">Sobre mí</a><a href="#newsletter">Newsletter</a><a href="#contacto">Contacto</a>
+ <a href="#tablero">Tablero de indicadores</a><a href="#herramientas">Herramientas</a><a href="#publicaciones">Publicaciones</a><a href="#recursos">Recursos y fuentes</a><a href="#sitio">Sobre este sitio</a><a href="#newsletter">Newsletter</a><a href="#contacto">Contacto</a>
 </aside>
 
 <main>
@@ -160,43 +160,16 @@ footer p{font-size:13.5px;line-height:1.65;color:var(--soft);margin:8px 0 0}.fb{
   <div class="tool"><h3>Calculadora de inflación</h3><p>Cuánto vale hoy un monto de un mes anterior, según el IPC mensual del INDEC.</p>
    <div class="fl"><label>Monto en pesos<input class="in" id="cm" type="number" value="100000" min="0"></label><span></span><label>Desde<select class="in" id="cf2"></select></label><label>Hasta<select class="in" id="ct"></select></label></div>
    <div class="out" id="co">Cargando series…</div></div>
-  <div class="tool"><h3>Conversor de dólares</h3><p>Pesos y dólares según cada cotización, con el precio de venta de hoy.</p>
+  <div class="tool"><h3>Conversor de dólares</h3><p>Pesos y dólares según cada cotización, con la cotización de compra o venta según la operación.</p>
    <div class="fl"><label>Monto<input class="in" id="ca" type="number" value="100000" min="0"></label><label>Conversión<select class="in" id="cd"><option value="p">Pesos a dólares</option><option value="u">Dólares a pesos</option></select></label></div>
    <div id="cr"><p class="na">Cargando cotizaciones…</p></div></div>
  </div>
  <p class="note">Calculadora: se compone la inflación de los meses posteriores al inicial hasta el final inclusive. Es una referencia, no un ajuste contractual (para eso rige el índice que pacten las partes).</p>
 </div></section>
 
-<section id="agenda"><div class="wrap">
- <div class="sh"><h2 class="st">Agenda de datos</h2><span class="sl">Qué mirar y con qué frecuencia</span></div>
- <p class="lead">Los indicadores que mueven la conversación económica, quién los publica y cada cuánto. Las fechas exactas figuran en el <a href="https://www.indec.gob.ar" target="_blank" rel="noopener" style="color:var(--accT);text-decoration:underline">calendario oficial del INDEC</a>.</p>
- <div style="overflow-x:auto"><table><thead><tr><th>Indicador</th><th>Organismo</th><th>Frecuencia</th><th>Qué dice</th></tr></thead><tbody>
-  <tr><td>IPC</td><td>INDEC</td><td>Mensual</td><td>Variación de precios al consumidor</td></tr>
-  <tr><td>EMAE</td><td>INDEC</td><td>Mensual</td><td>Actividad económica, con rezago de aproximadamente dos meses</td></tr>
-  <tr><td>Balanza comercial</td><td>INDEC</td><td>Mensual</td><td>Exportaciones, importaciones y saldo</td></tr>
-  <tr><td>REM</td><td>BCRA</td><td>Mensual</td><td>Expectativas de inflación, tipo de cambio y actividad de analistas</td></tr>
-  <tr><td>Reservas y base monetaria</td><td>BCRA</td><td>Diaria</td><td>Liquidez en dólares y circulación de pesos</td></tr>
-  <tr><td>Resultado fiscal</td><td>Ministerio de Economía</td><td>Mensual</td><td>Ingresos, gasto y resultado del sector público</td></tr>
-  <tr><td>Mercado de trabajo (EPH)</td><td>INDEC</td><td>Trimestral</td><td>Empleo, desocupación e ingresos</td></tr>
-  <tr><td>PIB</td><td>INDEC</td><td>Trimestral</td><td>Producción total y sus componentes</td></tr>
- </tbody></table></div>
-</div></section>
-
 <section id="publicaciones"><div class="wrap">
  <div class="sh"><h2 class="st">Publicaciones</h2><span class="sl">Análisis propio</span></div>
  <div id="pub"></div>
-</div></section>
-
-<section id="glosario"><div class="wrap">
- <div class="sh"><h2 class="st">Glosario esencial</h2><span class="sl">Economía en simple</span></div>
- <details open><summary>Inflación e IPC</summary><p>La inflación es el aumento sostenido del nivel general de precios. El INDEC la mide con el Índice de Precios al Consumidor (IPC), que sigue el precio de una canasta de bienes y servicios que consumen los hogares.</p></details>
- <details><summary>Riesgo país</summary><p>Es la sobretasa, en puntos básicos, que pagan los bonos soberanos en dólares sobre los del Tesoro de EE.UU. Cuanto más alto, más caro o difícil es el financiamiento externo. Cada 100 puntos básicos equivalen a un punto porcentual.</p></details>
- <details><summary>Brecha cambiaria</summary><p>Es la diferencia porcentual entre una cotización paralela o financiera (blue, MEP, CCL) y el dólar oficial. Una brecha amplia suele reflejar restricciones para acceder al mercado oficial y expectativas de devaluación.</p></details>
- <details><summary>Dólar MEP y contado con liquidación</summary><p>Ambos se obtienen comprando un activo en pesos y vendiéndolo en dólares. El MEP deja los dólares en una cuenta local; el contado con liquidación permite girarlos al exterior.</p></details>
- <details><summary>Reservas brutas y netas</summary><p>Las brutas son todos los activos externos del Banco Central. Las netas descuentan los pasivos de corto plazo, como swaps y encajes en dólares, y son una mejor medida de la capacidad real de intervenir.</p></details>
- <details><summary>EMAE</summary><p>El Estimador Mensual de Actividad Económica del INDEC aproxima la evolución del PIB mes a mes. Se publica con un rezago y suele revisarse.</p></details>
- <details><summary>Resultado primario y financiero</summary><p>El primario es lo que queda de los ingresos del Estado después del gasto, sin contar los intereses de la deuda. El financiero descuenta también los intereses.</p></details>
- <details><summary>Tipo de cambio real</summary><p>Compara el precio de los bienes locales con el de los socios comerciales, ajustado por el tipo de cambio nominal. Mide la competitividad: cuando se aprecia, producir en el país se encarece frente al exterior.</p></details>
 </div></section>
 
 <section id="recursos"><div class="wrap">
@@ -215,29 +188,10 @@ footer p{font-size:13.5px;line-height:1.65;color:var(--soft);margin:8px 0 0}.fb{
  <div class="sh"><h2 class="st">Sobre este sitio</h2><span class="sl">De qué se trata Datonomía</span></div>
  <p class="lead">Datonomía es mi proyecto personal para seguir la economía argentina con datos propios a la vista, y para practicar lo que estudio.</p>
  <div class="tl2">
-  <div class="tool"><h3>Qué es</h3><p>Un tablero con los números que miro todos los días: dólar, inflación, riesgo país, actividad y reservas. Suma dos calculadoras para hacer cuentas propias, una agenda de qué publica cada organismo y un glosario en criollo.</p></div>
+  <div class="tool"><h3>Qué es</h3><p>Un tablero con los números que miro todos los días: dólar, inflación, riesgo país, actividad y reservas. Suma dos calculadoras para hacer cuentas propias.</p></div>
   <div class="tool"><h3>Por qué lo armé</h3><p>Quería tener en un solo lugar lo que importa y que cualquiera pueda chequearlo. Por eso cada indicador dice de dónde sale, y si una fuente no responde lo marco como no disponible en vez de mostrar un número viejo.</p></div>
   <div class="tool"><h3>Cómo se leen los gráficos</h3><p>Cada dato se compara con el anterior: verde si mejora, rojo si empeora. El criterio cambia según el indicador (menos inflación es mejor, más reservas también). Debajo de cada gráfico escribo si viene subiendo o cayendo, y desde hace cuánto.</p></div>
   <div class="tool"><h3>Cómo está hecho</h3><p>Es una sola página en HTML, CSS y JavaScript, sin librerías. Los datos se piden en vivo a DolarAPI, ArgentinaDatos y datos.gob.ar, que publican series del INDEC y el BCRA. Lo diseñé, lo programé y lo mantengo yo.</p></div>
- </div>
-</div></section>
-
-<section id="sobre"><div class="wrap">
- <div class="sh"><h2 class="st">Sobre mí</h2><span class="sl">Quién escribe</span></div>
- <div class="ab">
-  <div>
-   <div class="ah"><div class="av">MI</div><span>Marcos Javier Ibáñez · Economista</span></div>
-   <p>Soy Marcos Ibañez, economista egresado en la UNDAV.</p>
-   <div class="chips"><span class="chip">Análisis financiero</span><span class="chip">Macroeconomía</span><span class="chip">Mercado</span><span class="chip">Política económica</span><span
-   <p style="margin-top:22px"><a class="btn s" data-l="cv" href="#" target="_blank" rel="noopener">Descargar CV</a></p>
-  </div>
-  <div class="ex">
-   <div><b>Analista de control de gestión y fiscalización</b><span>Secretaría General de la Presidencia de la Nación · desde 2021</span></div>
-   <div><b>Docente técnico de Electrónica</b><span>E.T. N°1 Otto Krause · desde 2025</span></div>
-   <div><b>Analista contable y gestión tributaria</b><span>Estudio Mori · 2017–2020</span></div>
-   <div><b>Licenciatura en Economía</b><span>Universidad Nacional de Avellaneda (UNDAV)</span></div>
-   <div><b>Técnico Electrónico</b><span>Título de 2017</span></div>
-  </div>
  </div>
 </div></section>
 
@@ -264,7 +218,7 @@ footer p{font-size:13.5px;line-height:1.65;color:var(--soft);margin:8px 0 0}.fb{
 
 <script>
 // Completá estos datos. Lo que quede vacío oculta su botón o enlace.
-var C={email:'ibzmarcos@gmail.com',linkedin:'',github:'https://github.com/ibzmarcos',cv:''};
+var C={email:'ibzmarcos@gmail.com',linkedin:'',github:'https://github.com/ibzmarcos',cv:'cv.pdf'};
 // Publicaciones: agregá objetos {fecha:'12 nov 2026',seccion:'Economía',titulo:'…',url:'https://…'}
 var PUBS=[];
 // Newsletter: pegá acá el endpoint de Formspree (https://formspree.io/f/xxxx) o de Buttondown. Vacío = la sección se oculta.
@@ -285,7 +239,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape')document.body.classList.remov
 function clock(){const d=new Date();$('md').textContent=d.toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});$('mt').textContent=d.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'})+' ARG'}
 clock();setInterval(clock,30000);
 
-$('pub').innerHTML=PUBS.length?'<table><thead><tr><th>Fecha</th><th>Sección</th><th>Título</th></tr></thead><tbody>'+PUBS.map(p=>`<tr><td>${p.fecha}</td><td>${p.seccion}</td><td>${p.url?`<a href="${p.url}">${p.titulo}</a>`:p.titulo}</td></tr>`).join('')+'</tbody></table>':'<div class="empty">Estoy preparando las primeras publicaciones. Mientras tanto, el tablero, las herramientas y el glosario ya están disponibles.</div>';
+$('pub').innerHTML=PUBS.length?'<table><thead><tr><th>Fecha</th><th>Sección</th><th>Título</th></tr></thead><tbody>'+PUBS.map(p=>`<tr><td>${p.fecha}</td><td>${p.seccion}</td><td>${p.url?`<a href="${p.url}">${p.titulo}</a>`:p.titulo}</td></tr>`).join('')+'</tbody></table>':'<div class="empty">Estoy preparando las primeras publicaciones. Mientras tanto, el tablero y las herramientas ya están disponibles.</div>';
 
 const KP=[['oficial','Dólar oficial','Venta · DolarAPI'],['blue','Dólar blue','Venta · DolarAPI'],['mep','Dólar MEP','Venta · DolarAPI'],['ccl','Contado con liquidación','Venta · DolarAPI'],['brecha','Brecha blue / oficial','Cálculo propio'],['infl','Inflación mensual','INDEC vía ArgentinaDatos'],['riesgo','Riesgo país','ArgentinaDatos'],['emae','Actividad (EMAE)','Var. interanual · INDEC'],['res','Reservas del BCRA','datos.gob.ar / BCRA']];
 $('kg').innerHTML=KP.map(k=>`<div class="kpi"><div class="kl">${k[1]}</div><div class="kv" data-k="${k[0]}">—</div><div class="ks">${k[2]}</div></div>`).join('');
@@ -336,11 +290,11 @@ function th(){const v=Object.values(TH),n=v.length;if(!n)return;const u=v.filter
  $('thd').innerHTML=`<circle cx="60" cy="60" r="50" fill="none" stroke="var(--red)" stroke-width="16" opacity=".85"/><circle cx="60" cy="60" r="50" fill="none" stroke="var(--green)" stroke-width="16" stroke-dasharray="${l.toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 60 60)"/><text x="60" y="66" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="22" fill="var(--text)">${u}/${n}</text>`;
  $('thl').innerHTML=`<div class="g">▲ ${u} mejoran</div><div class="b">▼ ${n-u} empeoran</div>`}
 
-let Q={},W=[];
+let Q={},QC={},W=[];
 const fail=ks=>ks.forEach(k=>put(k,'No disponible'));
 J('https://dolarapi.com/v1/dolares').then(a=>{const f=c=>(a.find(x=>x.casa===c)||{}).venta;Q={oficial:f('oficial'),blue:f('blue'),mep:f('bolsa'),ccl:f('contadoconliqui')};
  for(const k in Q)Q[k]?put(k,'$'+fmt(Q[k])):put(k,'No disponible');
- Q.blue&&Q.oficial?put('brecha',((Q.blue/Q.oficial-1)*100).toFixed(1)+'%'):put('brecha','No disponible');conv();try{const z={oficial:'oficial',blue:'blue',mep:'bolsa',ccl:'contadoconliqui'};for(const k in z){const x=a.find(y=>y.casa===z[k]);if(x&&x.fechaActualizacion)stamp(k,fd(x.fechaActualizacion))}}catch(e){}}).catch(()=>{fail(['oficial','blue','mep','ccl','brecha']);$('cr').innerHTML='<p class="na">Cotizaciones no disponibles por ahora.</p>'});
+ Q.blue&&Q.oficial?put('brecha',((Q.blue/Q.oficial-1)*100).toFixed(1)+'%'):put('brecha','No disponible');const g=c=>(a.find(x=>x.casa===c)||{}).compra;QC={oficial:g('oficial'),blue:g('blue'),mep:g('bolsa'),ccl:g('contadoconliqui')};conv();try{const z={oficial:'oficial',blue:'blue',mep:'bolsa',ccl:'contadoconliqui'};for(const k in z){const x=a.find(y=>y.casa===z[k]);if(x&&x.fechaActualizacion)stamp(k,fd(x.fechaActualizacion))}}catch(e){}}).catch(()=>{fail(['oficial','blue','mep','ccl','brecha']);$('cr').innerHTML='<p class="na">Cotizaciones no disponibles por ahora.</p>'});
 J('https://api.argentinadatos.com/v1/finanzas/indices/inflacion').then(l=>{l=l.filter(r=>isFinite(r.valor));W=l.slice(-61);const a=l.at(-1),b=l.at(-2);
  put('infl',a.valor.toFixed(1)+'%',Math.sign(a.valor-b.valor),a.valor<=b.valor);
  stamp('infl',mes(a.fecha));setS(1,{p:l.slice(-12).map(r=>({v:r.valor,f:r.fecha})),b:1,h:0,f:v=>v.toFixed(1)+'%',d:mes});
@@ -361,7 +315,7 @@ function calc(){const a=+$('cf2').value,b=+$('ct').value,m=+$('cm').value||0,o=$
  let f=1;for(let i=a+1;i<=b;i++)f*=1+W[i].valor/100;
  o.innerHTML=`$${fmt(m)} de ${mes(W[a].fecha)} equivalen a <b>$${fmt(m*f)}</b> en ${mes(W[b].fecha)}<br><small>Inflación acumulada: ${((f-1)*100).toFixed(1)}%</small>`}
 function conv(){const a=+$('ca').value||0,u=$('cd').value==='u',L=[['oficial','Oficial'],['blue','Blue'],['mep','MEP'],['ccl','Contado con liquidación']].filter(x=>Q[x[0]]);
- $('cr').innerHTML=L.length?L.map(x=>`<div class="row"><span>${x[1]}</span><b>${u?'$'+fmt(a*Q[x[0]]):'US$ '+(a/Q[x[0]]).toLocaleString('es-AR',{maximumFractionDigits:2})}</b></div>`).join(''):'<p class="na">Cotizaciones no disponibles por ahora.</p>'}
+ $('cr').innerHTML=L.length?L.map(x=>`<div class="row"><span>${x[1]}</span><b>${u?'$'+fmt(a*QC[x[0]]):'US$ '+(a/Q[x[0]]).toLocaleString('es-AR',{maximumFractionDigits:2})}</b></div>`).join(''):'<p class="na">Cotizaciones no disponibles por ahora.</p>'}
 ['cm','cf2','ct'].forEach(i=>$(i).addEventListener('input',calc));['ca','cd'].forEach(i=>$(i).addEventListener('input',conv));
 
 if(!NL_URL){$('newsletter').hidden=true;document.querySelectorAll('a[href="#newsletter"]').forEach(a=>a.hidden=true)}
