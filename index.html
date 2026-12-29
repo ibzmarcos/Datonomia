@@ -459,10 +459,20 @@ function renderThermometer(){
  $('thermoLabel').innerHTML=`<span class="good">▲ ${good} mejoran</span><br><span class="bad">▼ ${total-good} empeoran</span>`;
 }
 function fetchJSON(url){
- return fetch(url).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
- .then(data=>{try{localStorage.setItem('margen:'+url,JSON.stringify(data))}catch(e){}return data})
- .catch(error=>{let cached=null;try{cached=localStorage.getItem('margen:'+url)}catch(e){}if(cached){$('cacheNotice').hidden=false;return JSON.parse(cached)}throw error});
-}
+ const cacheKey='margen:v2:'+url;
+ return fetch(url,{cache:'no-store'})
+  .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+  .then(data=>{try{localStorage.setItem(cacheKey,JSON.stringify({ts:Date.now(),data}))}catch(e){}return data})
+  .catch(error=>{
+   try{
+    const raw=localStorage.getItem(cacheKey);
+    if(raw){
+     const parsed=JSON.parse(raw);
+     if(parsed&&parsed.data){$('cacheNotice').hidden=false;return parsed.data}
+    }
+   }catch(e){}
+   throw error;
+  });
 function markUnavailable(keys){keys.forEach(k=>updateValue(k,'No disponible'))}
 
 function describeTrend(points,format,moreIsBetter){
@@ -608,6 +618,13 @@ renderTicker();
 loadExchangeRates();
 document.querySelectorAll('nav a').forEach(a=>new IntersectionObserver(([e])=>a.classList.toggle('active',e.isIntersecting),{rootMargin:'-40% 0px -55% 0px'}).observe(document.querySelector(a.getAttribute('href'))));
 Promise.allSettled([loadInflation(),loadRisk(),loadEmae(),loadReserves(),loadBlueHistory()]);
+setInterval(loadExchangeRates,15*60*1000);
+document.addEventListener('visibilitychange',()=>{
+ if(document.visibilityState==='visible'){
+  loadExchangeRates();
+  Promise.allSettled([loadInflation(),loadRisk(),loadEmae(),loadReserves(),loadBlueHistory()]);
+ }
+});
 </script>
 </body>
 </html>
