@@ -12,23 +12,23 @@
 <meta property="og:site_name" content="MARGEN.">
 <meta property="og:title" content="MARGEN | Marcos J. Ibáñez — Economía & Datos">
 <meta property="og:description" content="Análisis macroeconómico, mercados y finanzas con datos, método y perspectiva propia.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23101827'/%3E%3Ctext x='50' y='69' font-size='43' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23F4F1E9'%3EM%3C/text%3E%3Cpath d='M18 82H82' stroke='%23C5A875' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23101827'/%3E%3Ctext x='50' y='69' font-size='43' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23F4F1E9'%3EM%3C/text%3E%3Cpath d='M18 82H82' stroke='%235ec0ee' stroke-width='4'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Marcos J. Ibáñez","email":"ibzmarcos@gmail.com","jobTitle":"Economista","alumniOf":"Universidad Nacional de Avellaneda","knowsAbout":["Economía argentina","Macroeconomía","Finanzas","Análisis de datos"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
 <style>
 :root{
- --bg:#f5f4f0;--surface:#fff;--surface2:#eeede8;--ink:#172233;--muted:#697383;
+ --bg:#f5f4f0;--surface:#fff;--surface2:#eeede8;--ink:#172233;--muted:#5d6777;
  --line:rgba(23,34,51,.13);--line2:rgba(23,34,51,.23);--navy:#101827;
- --accent:#b18b52;--blue:#416c9b;--green:#25845d;--red:#bd514b;
+ --accent:#14729f;--blue:#416c9b;--green:#25845d;--red:#bd514b;
  --serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--mono:'DM Mono',monospace;
  --shadow:0 12px 34px -26px rgba(16,24,39,.35);color-scheme:light
 }
 [data-theme="dark"]{
  --bg:#0c121b;--surface:#131d2a;--surface2:#182434;--ink:#edf0f3;--muted:#a0aaba;
  --line:rgba(237,240,243,.12);--line2:rgba(237,240,243,.23);--navy:#080e16;
- --accent:#c6a16b;--blue:#83a9d2;--green:#58c497;--red:#ee817a;
+ --accent:#5ec0ee;--blue:#83a9d2;--green:#58c497;--red:#ee817a;
  --shadow:0 14px 36px -25px rgba(0,0,0,.8);color-scheme:dark
 }
 *{box-sizing:border-box}
@@ -63,12 +63,12 @@ nav a:hover{color:var(--ink)}
 .button.primary{background:var(--accent);border-color:var(--accent);color:#101827}
 .button:hover{transform:translateY(-1px);filter:brightness(1.05)}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--navy);color:#f4f1e9;padding:112px 0 104px}
-.hero:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(65,108,155,.28),transparent 42%),linear-gradient(120deg,transparent 55%,rgba(177,139,82,.08))}
-.hero:after{content:"";position:absolute;z-index:-1;right:-80px;bottom:-220px;width:660px;height:500px;border:1px solid rgba(197,168,117,.22);border-radius:50%;box-shadow:0 0 0 45px rgba(197,168,117,.025),0 0 0 90px rgba(197,168,117,.02),0 0 0 135px rgba(197,168,117,.015)}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(65,108,155,.28),transparent 42%),linear-gradient(120deg,transparent 55%,rgba(94,192,238,.08))}
+.hero:after{content:"";position:absolute;z-index:-1;right:-80px;bottom:-220px;width:660px;height:500px;border:1px solid rgba(94,192,238,.22);border-radius:50%;box-shadow:0 0 0 45px rgba(94,192,238,.025),0 0 0 90px rgba(94,192,238,.02),0 0 0 135px rgba(94,192,238,.015)}
 .hero-content{max-width:850px}
-.eyebrow{font:10px var(--mono);letter-spacing:2px;text-transform:uppercase;color:#c6a16b}
+.eyebrow{font:10px var(--mono);letter-spacing:2px;text-transform:uppercase;color:#5ec0ee}
 .hero h1{font:700 clamp(64px,11vw,132px)/.95 var(--serif);letter-spacing:.045em;margin:22px 0 18px}
-.hero h1 span{color:#c6a16b}
+.hero h1 span{color:#5ec0ee}
 .hero-byline{font:12px var(--mono);letter-spacing:1px;text-transform:uppercase;color:#b9c3d0;margin:0 0 24px}
 .hero-copy{max-width:680px;font:400 clamp(19px,2.3vw,26px)/1.5 var(--serif);color:#e1e5ea;margin:0}
 .hero-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:34px}
@@ -145,25 +145,26 @@ td:first-child{font-weight:600}td:nth-child(2){color:var(--muted)}
 .pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
 .pill{padding:7px 9px;border:1px solid var(--line);font:9px var(--mono);color:var(--muted)}
 .contact{background:var(--navy);color:#f4f1e9;border:0}
-.contact .section-kicker{color:#c6a16b}
+.contact .section-kicker{color:#5ec0ee}
 .contact .section-title{color:#f4f1e9}
 .contact-copy{max-width:590px;color:#b9c3d0;font:15px/1.7 var(--sans);margin:0 auto 25px}
 .contact-inner{text-align:center}
-.email-link{display:inline-block;font:600 clamp(20px,4vw,31px) var(--serif);border-bottom:1px solid #c6a16b;padding-bottom:5px;overflow-wrap:anywhere}
+.email-link{display:inline-block;font:600 clamp(20px,4vw,31px) var(--serif);border-bottom:1px solid #5ec0ee;padding-bottom:5px;overflow-wrap:anywhere}
 .social-links{display:flex;justify-content:center;gap:22px;margin-top:23px;font:11px var(--mono);color:#c4ced9}
-.social-links a:hover{color:#c6a16b}
+.social-links a:hover{color:#5ec0ee}
 footer{padding:38px 0 24px;background:var(--bg)}
 .footer-top{display:flex;justify-content:space-between;gap:35px;padding-bottom:25px;border-bottom:1px solid var(--line)}
 .footer-description{max-width:470px;color:var(--muted);font:12px/1.7 var(--sans);margin-top:10px}
 .footer-right{max-width:380px;color:var(--muted);font:10px/1.8 var(--mono)}
 .footer-bottom{padding-top:18px;color:var(--muted);font:9px/1.7 var(--mono)}
 .mobile-menu{display:none}
+.mobile-panel{display:none}
 .menu-overlay{display:none}
 @media(max-width:900px){
  nav{display:none}.kpi-grid,.research-grid{grid-template-columns:repeat(2,1fr)}
  .dashboard-grid,.about-grid{grid-template-columns:1fr}.about-grid{gap:35px}
  .mobile-menu{display:inline-flex}.menu-overlay.open{display:block;position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.5)}
- .mobile-panel{position:fixed;right:0;top:0;bottom:0;width:min(350px,88vw);background:var(--bg);padding:28px;z-index:61;transform:translateX(105%);transition:transform .25s}
+ .mobile-panel{display:block;position:fixed;right:0;top:0;bottom:0;width:min(350px,88vw);background:var(--bg);padding:28px;z-index:61;transform:translateX(105%);transition:transform .25s}
  .mobile-panel.open{transform:translateX(0)}
  .mobile-panel .brand{margin-bottom:28px}.mobile-panel a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}
 }
@@ -186,26 +187,75 @@ footer{padding:38px 0 24px;background:var(--bg)}
 .hero{background:#0c1a30!important;color:#fff;padding:64px 0!important;min-height:0!important}
 .hero:before,.hero:after{display:none!important}
 .split{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center}
-.split img{width:100%;aspect-ratio:1;object-fit:cover;border:1px solid #b18b52}
+.split img{width:100%;aspect-ratio:1;object-fit:cover;border:1px solid #5ec0ee}
 .hero h1{font:600 clamp(40px,6vw,68px)/1.05 var(--serif)!important;color:#fff!important;margin:14px 0!important;letter-spacing:-.02em!important}
-.hero .eyebrow{color:#d3b57f!important}.hero-copy{color:#cfd7e3!important;margin:0 0 24px!important;max-width:620px}
+.hero .eyebrow{color:#5ec0ee!important}.hero-copy{color:#cfd7e3!important;margin:0 0 24px!important;max-width:620px}
 .hero .hero-meta{justify-content:flex-start!important;margin:0!important}.hero .button{color:#fff;border-color:#ffffff55}
 .split ul{list-style:none;padding:22px 0 0;margin:30px 0 0;border-top:1px solid #ffffff26;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;font:13px/1.5 var(--sans);color:#aab6c8}.split li b{display:block;color:#fff}
 #tablero{--bg:#08111f;--surface:#101d33;--surface2:#172640;--ink:#eef2f8;--muted:#9eabc0;--line:#ffffff18;--line2:#ffffff30;--blue:#52c7d9;--green:#35d07f;--red:#ff6b6b;background:var(--bg);color:var(--ink)}
 .thermo{display:none!important}:has(>.thermo){grid-template-columns:1fr!important}
 @media(max-width:760px){.split{grid-template-columns:1fr;gap:28px}.split img{max-width:200px}.split ul{grid-template-columns:1fr}}
-.hero{background:linear-gradient(#0c2240,#08162b)!important;padding:80px 0 32px!important;text-align:center;border-bottom:3px solid #b18b52}
+.hero{background:linear-gradient(#0c2240,#08162b)!important;padding:80px 0 32px!important;text-align:center;border-bottom:3px solid #5ec0ee}
 .hero .wrap{display:block}.hm{width:96px;height:96px}
 .hero h1{font-weight:500!important;letter-spacing:.22em!important;padding-left:.22em;margin:8px 0!important}
-.tag{font:italic 22px var(--serif);color:#d3b57f;margin:0 0 10px}
+.tag{font:italic 22px var(--serif);color:#5ec0ee;margin:0 0 10px}
 .hero .hero-copy{margin:0 auto 26px!important}.hero .hero-meta{justify-content:center!important}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);margin-top:64px;border-top:1px solid #ffffff26;border-bottom:1px solid #ffffff26;text-align:left}
 .cols a{padding:22px;font:13.5px/1.6 var(--sans);color:#aab6c8;border-left:1px solid #ffffff26}.cols a:first-child{border:0}.cols a:hover{background:#ffffff0a}
 .cols b{display:block;font:600 19px var(--serif);color:#fff;margin-bottom:4px}
 .by{margin:24px 0 0;font:13px var(--sans);color:#8f9cb0}.by a{color:#fff;text-decoration:underline}
 section:not(.hero){padding-top:80px;padding-bottom:80px}
-.section-title{border-left:3px solid #b18b52;padding-left:14px}.contact .section-title{border:0;padding:0}
+.section-title{border-left:3px solid #5ec0ee;padding-left:14px}.contact .section-title{border:0;padding:0}
 @media(max-width:760px){.cols{grid-template-columns:1fr;margin-top:40px}.cols a{border-left:0;border-top:1px solid #ffffff26}.hero h1{letter-spacing:.12em!important;padding-left:.12em}}
+
+/* === Edición 2027: portada con mercado a la vista === */
+header nav a.active{color:var(--ink);box-shadow:0 2px 0 #5ec0ee}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:16px;border-bottom:1px solid var(--line)}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);padding:9px 12px;font:600 12px var(--sans);cursor:pointer}
+.tabs button[aria-selected="true"]{color:var(--ink);border-color:#5ec0ee}
+.dashboard-grid{grid-template-columns:1fr}
+#chartArea svg{max-height:420px;cursor:crosshair}
+#chartReadout{font:12px var(--mono);min-height:18px;color:var(--ink);margin-top:6px}
+.research-card:first-child:not(:only-child){grid-column:span 2;border-top:3px solid #5ec0ee}
+.research-card:first-child:not(:only-child) h3{font-size:30px}
+@media(max-width:600px){.research-card:first-child{grid-column:auto!important}.header-actions .button.primary{display:none}}
+
+/* === Sistema editorial === */
+.group{font:600 11px var(--mono);letter-spacing:2px;text-transform:uppercase;color:#5ec0ee;margin:26px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line2)}
+.kpis{display:grid;gap:12px}.kpis.fx{grid-template-columns:repeat(5,1fr)}.kpis.macro{grid-template-columns:repeat(4,1fr)}
+.kpi-label,.kpi-source,.chart-source,.note,.fields label,.footer-bottom{font-size:11px}
+.kpi-value{font-size:27px}
+.tool-card{border-top:3px solid #5ec0ee}.field{min-height:44px}
+.conversion-row{font-size:14px;padding:13px 0}.conversion-row strong{font:600 19px var(--serif)}
+.lines{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);margin-bottom:28px}
+.lines div{padding:20px 22px 4px 0}.lines span{font:11px var(--mono);color:var(--accent)}
+.lines h3{font:600 23px var(--serif);margin:8px 0 4px}.lines p{margin:0;color:var(--muted);font-size:14px}
+footer{background:#08162b;color:#eef2f8;border-top:3px solid #5ec0ee}
+footer .footer-description,footer .footer-right,footer .footer-bottom,footer .brand small{color:#9eabc0}
+footer .footer-top{border-color:#ffffff26}
+.contact{border-bottom:0}
+@media(max-width:1100px){.kpis.fx{grid-template-columns:repeat(3,1fr)}.kpis.macro{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.lines{grid-template-columns:1fr}.kpis.fx,.kpis.macro{grid-template-columns:repeat(2,1fr)}.kpi{padding:14px}.kpi-value{font-size:22px}}
+/* contraste: dorado más oscuro para texto chico sobre fondo claro */
+.lines span,.research-card .tag:not(p){color:#14729f}
+[data-theme="dark"] .lines span,[data-theme="dark"] .research-card .tag:not(p){color:#5ec0ee}
+
+/* cinta siempre en movimiento (se frena al pasar el cursor) */
+#tickerTrack{animation:ticker 40s linear infinite!important}
+.ticker:hover #tickerTrack{animation-play-state:paused!important}
+.button.primary{background:#5ec0ee;border-color:#5ec0ee}
+.hero .tag{margin-bottom:28px}
+/* portada de notas */
+.front{background:#08111f;color:#fff;padding:32px 0 40px!important;border:0}
+.front-grid{display:grid;grid-template-columns:1.9fr 1fr;gap:28px;align-items:start}.front-grid.solo{grid-template-columns:1fr}
+.story{display:block}.pic{aspect-ratio:16/9;background:linear-gradient(135deg,#14345f,#0c2240) center/cover}
+.lead .pic{aspect-ratio:16/10}.solo .lead .pic{aspect-ratio:21/9}
+.story h2{font:700 19px/1.3 var(--sans);margin:12px 0 6px}.story em{font-style:normal;color:#5ec0ee}
+.story small{color:#9eabc0;font-size:12px}.story p{color:#cfd7e3;margin:0 0 10px;line-height:1.55}
+.lead .txt{position:relative;margin:-90px 24px 0;padding:22px 26px;background:#0c2240;border-top:3px solid #5ec0ee;box-shadow:0 22px 45px -15px #000;transition:transform .25s}
+.lead:hover .txt{transform:translateY(-6px)}.lead h2{font-size:clamp(23px,3.2vw,38px);margin-top:0}
+.side:hover h2{text-decoration:underline}.sides{display:grid;gap:26px}
+@media(max-width:760px){.front-grid{grid-template-columns:1fr}.lead .txt{margin:-32px 10px 0;padding:16px}}
 </style>
 </head>
 <body>
@@ -213,7 +263,7 @@ section:not(.hero){padding-top:80px;padding-bottom:80px}
 <div class="ticker" aria-label="Últimos datos económicos disponibles"><div id="tickerTrack"></div></div>
 <header>
  <div class="wrap header-inner">
-  <a class="brand" href="#inicio" aria-label="MARGEN, inicio"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#0c2240"/><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="3"/><path d="M11 39h26" stroke="#b18b52" stroke-width="2"/></svg><span>MARGEN<small>ECONOMÍA & DATOS</small></span></a>
+  <a class="brand" href="#inicio" aria-label="MARGEN, inicio"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#0c2240"/><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="3"/><path d="M11 39h26" stroke="#5ec0ee" stroke-width="2"/></svg><span>MARGEN<small>ECONOMÍA & DATOS</small></span></a>
   <nav aria-label="Navegación principal">
    <a href="#tablero">Indicadores</a><a href="#herramientas">Herramientas</a><a href="#research">Publicaciones</a>
   </nav>
@@ -226,16 +276,16 @@ section:not(.hero){padding-top:80px;padding-bottom:80px}
 </header>
 <div class="menu-overlay" id="menuOverlay"></div>
 <aside class="mobile-panel" id="mobilePanel" aria-label="Menú de navegación">
- <div class="brand"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#0c2240"/><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="3"/><path d="M11 39h26" stroke="#b18b52" stroke-width="2"/></svg><span>MARGEN<small>ECONOMÍA & DATOS</small></span></div>
+ <div class="brand"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#0c2240"/><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="3"/><path d="M11 39h26" stroke="#5ec0ee" stroke-width="2"/></svg><span>MARGEN<small>ECONOMÍA & DATOS</small></span></div>
  <a href="#tablero">Indicadores</a><a href="#herramientas">Herramientas</a><a href="#research">Publicaciones</a><a href="#contacto">Contacto</a>
 </aside>
 
 <main>
+<section class="front" id="portada" hidden><div class="wrap front-grid" id="frontGrid"></div></section>
 <section class="hero" id="inicio"><div class="wrap">
- <svg class="hm" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M11 39h26" stroke="#b18b52" stroke-width="1.2"/></svg>
+ <svg class="hm" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M11 39h26" stroke="#5ec0ee" stroke-width="1.2"/></svg>
  <h1>MARGEN</h1>
- <p class="tag">Economía y finanzas de la Argentina</p>
- <p class="hero-copy">Indicadores, herramientas y análisis con fuentes a la vista.</p>
+ <p class="tag">Economía y finanzas</p>
  <div class="hero-meta"><a class="button primary" href="#tablero">Indicadores</a><a class="button" href="#research">Publicaciones</a></div>
  <div class="cols"><a href="#tablero"><b>Indicadores</b>Tipo de cambio, precios, riesgo país, actividad y reservas.</a><a href="#herramientas"><b>Herramientas</b>Calculadora de inflación y conversor de monedas.</a><a href="#research"><b>Publicaciones</b>Notas e investigación económica.</a></div>
  <p class="by">Dirigido por Marcos J. Ibáñez, economista (UNDAV) · <a data-link="cv" href="cv.pdf" target="_blank" rel="noopener">CV</a> · <a data-link="linkedin" href="https://www.linkedin.com/in/ibzmarcos/" target="_blank" rel="noopener">LinkedIn</a></p>
@@ -245,15 +295,16 @@ section:not(.hero){padding-top:80px;padding-bottom:80px}
  <div class="wrap">
   <div class="section-head"><h2 class="section-title">Indicadores económicos</h2><span class="status">Últimos datos disponibles</span></div>
   <p class="section-intro">Un tablero de seguimiento de variables relevantes de la economía argentina. Las cotizaciones pueden actualizarse diariamente; los indicadores macroeconómicos siguen la periodicidad de publicación de cada organismo.</p>
-  <div class="kpi-grid" id="kpiGrid"></div>
+  <div id="kpiGrid"></div>
   <div class="dashboard-grid">
    <div class="panel">
+    <div class="tabs" id="chartTabs" role="tablist"></div>
     <div class="chart-head"><h3 id="chartTitle">Evolución de indicadores</h3><span id="chartPosition"></span></div>
     <small id="chartSubtitle"></small>
     <div id="chartArea"><p class="section-intro">Cargando series…</p></div>
+    <div id="chartReadout" aria-live="polite"></div>
     <div class="chart-source" id="chartSource"></div>
     <div class="chart-trend" id="chartTrend" hidden></div>
-    <div class="chart-controls"><button id="chartPrev" type="button" aria-label="Gráfico anterior">‹</button><button id="chartNext" type="button" aria-label="Gráfico siguiente">›</button></div>
    </div>
    <div class="panel thermo">
     <h3>Lectura del tablero</h3><small>Balance de los indicadores con variación comparable disponible</small>
@@ -299,6 +350,11 @@ section:not(.hero){padding-top:80px;padding-bottom:80px}
  <div class="wrap">
   <div class="section-head"><h2 class="section-title">Publicaciones</h2><span class="section-kicker">Análisis propio</span></div>
   <p class="section-intro">Investigaciones y notas sobre coyuntura macroeconómica, dinámica de precios, mercados y finanzas. Cada publicación debe explicitar sus fuentes, metodología y alcance.</p>
+  <div class="lines">
+   <div><span>01</span><h3>Macroeconomía</h3><p>Actividad, sector externo y reservas.</p></div>
+   <div><span>02</span><h3>Precios</h3><p>Inflación y sus componentes.</p></div>
+   <div><span>03</span><h3>Mercados</h3><p>Tipo de cambio y riesgo país.</p></div>
+  </div>
   <div id="researchList" class="research-grid"></div>
  </div>
 </section>
@@ -319,7 +375,7 @@ section:not(.hero){padding-top:80px;padding-bottom:80px}
 <footer>
  <div class="wrap">
   <div class="footer-top">
-   <div><div class="brand"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#0c2240"/><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="3"/><path d="M11 39h26" stroke="#b18b52" stroke-width="2"/></svg><span>MARGEN<small>ECONOMÍA & DATOS</small></span></div><p class="footer-description">Research económico y financiero de Marcos J. Ibáñez. Análisis macroeconómico, mercados y finanzas con datos, método y perspectiva propia.</p></div>
+   <div><div class="brand"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#0c2240"/><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="3"/><path d="M11 39h26" stroke="#5ec0ee" stroke-width="2"/></svg><span>MARGEN<small>ECONOMÍA & DATOS</small></span></div><p class="footer-description">Research económico y financiero de Marcos J. Ibáñez. Análisis macroeconómico, mercados y finanzas con datos, método y perspectiva propia.</p></div>
    <div class="footer-right">Indicadores: DolarAPI, ArgentinaDatos, INDEC, BCRA y datos.gob.ar.<br>Este sitio utiliza fuentes públicas y servicios de terceros. La disponibilidad de sus datos puede variar.</div>
   </div>
   <div class="footer-bottom">© <span id="year"></span> MARGEN · Marcos J. Ibáñez. Las opiniones y análisis son personales y no representan la posición de ninguna institución. El contenido es informativo y no constituye recomendación de inversión.</div>
@@ -336,6 +392,7 @@ const CONFIG={
 };
 /* Sumá publicaciones con: {fecha:'Diciembre 2026',categoria:'Macro',titulo:'Título',descripcion:'Resumen breve',url:'https://...'} */
 const PUBLICATIONS=[];
+/* La primera de la lista es la nota principal de la portada. Para la foto agregá: imagen:'nota1.jpg' */
 
 const $=id=>document.getElementById(id);
 const number=n=>Number(n).toLocaleString('es-AR',{maximumFractionDigits:0});
@@ -365,6 +422,12 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 function updateClock(){const d=new Date();$('dateLine').textContent='Argentina · '+d.toLocaleDateString('es-AR',{weekday:'long',day:'numeric',month:'long'})+' · '+d.toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'})}
 updateClock();setInterval(updateClock,30000);
 
+if(PUBLICATIONS.length){
+ const story=(p,i)=>`<a class="story ${i?'side':'lead'}" href="${p.url||'#research'}"><div class="pic"${p.imagen?` style="background-image:url('${p.imagen}')"`:''}></div><div class="txt"><h2><em>${p.categoria||'Informe'}</em> ${p.titulo||''}</h2>${i?'':`<p>${p.descripcion||''}</p>`}<small>por Marcos J. Ibáñez · ${p.fecha||''}</small></div></a>`;
+ const rest=PUBLICATIONS.slice(1,3);
+ $('frontGrid').innerHTML=story(PUBLICATIONS[0],0)+(rest.length?`<div class="sides">${rest.map((p,i)=>story(p,i+1)).join('')}</div>`:'');
+ $('frontGrid').classList.toggle('solo',!rest.length);$('portada').hidden=false;
+}
 $('researchList').innerHTML=PUBLICATIONS.length?PUBLICATIONS.map(p=>`
  <a class="research-card" href="${p.url||'#'}" ${p.url?'target="_blank" rel="noopener"':''}>
   <span class="tag">${p.categoria||'Research'} · ${p.fecha||''}</span>
@@ -377,7 +440,8 @@ const KPI=[
  ['inflation','Inflación mensual','INDEC · ArgentinaDatos'],['risk','Riesgo país','ArgentinaDatos'],
  ['emae','Actividad · EMAE','Variación interanual · INDEC'],['reserves','Reservas BCRA','datos.gob.ar · BCRA']
 ];
-$('kpiGrid').innerHTML=KPI.map(k=>`<article class="kpi" data-card="${k[0]}"><div class="kpi-label">${k[1]}</div><div class="kpi-value" data-value="${k[0]}">—</div><div class="kpi-source">${k[2]}</div></article>`).join('');
+const card=k=>`<article class="kpi" data-card="${k[0]}"><div class="kpi-label">${k[1]}</div><div class="kpi-value" data-value="${k[0]}">—</div><div class="kpi-source">${k[2]}</div></article>`;
+$('kpiGrid').innerHTML='<h3 class="group">Tipo de cambio</h3><div class="kpis fx">'+KPI.slice(0,5).map(card).join('')+'</div><h3 class="group">Macroeconomía y riesgo</h3><div class="kpis macro">'+KPI.slice(5).map(card).join('')+'</div>';
 const TICKER=[['official','Oficial'],['blue','Blue'],['mep','MEP'],['ccl','CCL'],['gap','Brecha'],['inflation','IPC mensual'],['risk','Riesgo país'],['emae','EMAE'],['reserves','Reservas']];
 const values={},balance={};
 function renderTicker(){const line=TICKER.map(([k,label])=>`<span>${label} <b>${values[k]?.text||'cargando…'}</b></span>`).join('');$('tickerTrack').innerHTML=line+line}
@@ -428,6 +492,11 @@ function drawChart(points,bar,format,formatDate,moreIsBetter){
  [0,Math.floor((n-1)/2),n-1].forEach((i,j)=>svg+=`<text class="chart-axis" x="${x(i)}" y="${H-7}" text-anchor="${j===0?'start':j===2?'end':'middle'}">${formatDate(points[i].f)}</text>`);
  if(n<=12)points.forEach((p,i)=>{if(bar||i===n-1)svg+=`<text class="chart-label" x="${x(i)}" y="${y(p.v)-7}" text-anchor="middle" fill="${color(i)}">${format(p.v)}</text>`});
  target.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Serie histórica">${svg}</svg>`;
+ const el=target.querySelector('svg'),out=$('chartReadout');
+ const read=e=>{const r=el.getBoundingClientRect(),k=Math.min(r.width/W,r.height/H),px=(e.clientX-r.left-(r.width-W*k)/2)/k;
+  const i=Math.max(0,Math.min(n-1,bar?Math.floor((px-L)/pw*n):Math.round((px-L)/pw*(n-1))));
+  out.textContent=formatDate(points[i].f)+' · '+format(points[i].v)};
+ el.addEventListener('pointermove',read);el.addEventListener('pointerdown',read);
  trend.hidden=false;trend.innerHTML=describeTrend(points,format,moreIsBetter);
 }
 const chartSpecs=[
@@ -440,14 +509,15 @@ const chartSpecs=[
 const chartData=[];let chartIndex=0;
 function showChart(){
  const spec=chartSpecs[chartIndex];$('chartTitle').textContent=spec.title;$('chartSubtitle').textContent=spec.subtitle;
- $('chartSource').textContent=spec.source;$('chartPosition').textContent=(chartIndex+1)+' / '+chartSpecs.length;
+ $('chartSource').textContent=spec.source;$('chartReadout').textContent='';
+ [...$('chartTabs').children].forEach((b,i)=>b.setAttribute('aria-selected',i===chartIndex));
  const item=chartData[chartIndex];if(item===undefined){$('chartArea').innerHTML='<p class="section-intro">Cargando serie…</p>';$('chartTrend').hidden=true}
  else if(!item){$('chartArea').innerHTML='<p class="section-intro">Serie no disponible.</p>';$('chartTrend').hidden=true}
  else drawChart(item.points,item.bar,item.format,item.date,item.moreIsBetter);
 }
 function setChart(i,item){chartData[i]=item;if(i===chartIndex)showChart()}
-$('chartPrev').addEventListener('click',()=>{chartIndex=(chartIndex+chartSpecs.length-1)%chartSpecs.length;showChart()});
-$('chartNext').addEventListener('click',()=>{chartIndex=(chartIndex+1)%chartSpecs.length;showChart()});
+$('chartTabs').innerHTML=['Dólar blue','Inflación','Riesgo país','Actividad','Reservas'].map(t=>`<button type="button" role="tab">${t}</button>`).join('');
+[...$('chartTabs').children].forEach((el,i)=>el.addEventListener('click',()=>{chartIndex=i;showChart()}));
 showChart();
 
 let inflationSeries=[];
@@ -462,7 +532,7 @@ function calculateInflation(){
 function renderExchange(){
  const amount=Number($('exchangeAmount').value)||0,isUsd=$('exchangeDirection').value==='usd';
  const names=[['official','Oficial'],['blue','Blue'],['mep','MEP'],['ccl','Contado con liquidación']];
- const rows=names.filter(([key])=>quotes[key]&&((isUsd?quotes.buy[key]:quotes.sell[key])>0));
+ const rows=names.filter(([key])=>((isUsd?quotes.buy[key]:quotes.sell[key])>0));
  $('exchangeResults').innerHTML=rows.length?rows.map(([key,name])=>`<div class="conversion-row"><span>${name}</span><strong>${isUsd?'$'+number(amount*quotes.buy[key]):'US$ '+(amount/quotes.sell[key]).toLocaleString('es-AR',{maximumFractionDigits:2})}</strong></div>`).join(''):'<p class="section-intro">Cotizaciones no disponibles por el momento.</p>';
 }
 const quotes={sell:{},buy:{}};
@@ -491,7 +561,7 @@ async function loadInflation(){
   if(list.length<2)throw new Error('Serie insuficiente');
   inflationSeries=list.slice(-72);
   const last=inflationSeries.at(-1),previous=inflationSeries.at(-2);
-  updateValue('inflation',Number(last.valor).toFixed(1)+'%',Math.sign(last.valor-previous.valor),Number(last.valor)<=Number(previous.valor));
+  updateValue('inflation',Number(last.valor).toFixed(1)+'%',Math.sign(last.valor-previous.valor),false);
   addObservationDate('inflation',monthLabel(last.fecha));
   setChart(1,{points:list.slice(-12).map(x=>({v:Number(x.valor),f:x.fecha})),bar:true,format:v=>v.toFixed(1)+'%',date:monthLabel,moreIsBetter:false});
   const options=inflationSeries.map((x,i)=>`<option value="${i}">${monthLabel(x.fecha)}</option>`).join('');
@@ -504,7 +574,7 @@ async function loadRisk(){
   const list=await fetchJSON('https://api.argentinadatos.com/v1/finanzas/indices/riesgo-pais');
   const clean=list.filter(x=>Number.isFinite(Number(x.valor))).sort((a,b)=>a.fecha.localeCompare(b.fecha));
   const a=clean.at(-1),b=clean.at(-2);if(!a||!b)throw new Error('Sin datos');
-  updateValue('risk',number(Number(a.valor))+' pb',Math.sign(a.valor-b.valor),Number(a.valor)<=Number(b.valor));addObservationDate('risk',dateLabel(a.fecha));
+  updateValue('risk',number(Number(a.valor))+' pb',Math.sign(a.valor-b.valor),false);addObservationDate('risk',dateLabel(a.fecha));
   setChart(2,{points:clean.slice(-90).map(x=>({v:Number(x.valor),f:x.fecha})),bar:false,format:v=>number(v),date:dayMonth,moreIsBetter:false});
  }catch(e){updateValue('risk','No disponible');setChart(2,null)}
 }
@@ -514,7 +584,7 @@ async function loadEmae(){
  try{
   const data=await fetchJSON(seriesUrl(id)),rows=data.data.filter(x=>Number.isFinite(Number(x[1])));
   const a=rows.at(-1),b=rows.at(-2);if(!a||!b)throw new Error('Sin datos');
-  updateValue('emae',(a[1]*100).toFixed(1)+'%',Math.sign(a[1]-b[1]),a[1]>=b[1]);addObservationDate('emae',monthLabel(a[0]));
+  updateValue('emae',(a[1]*100).toFixed(1)+'%',Math.sign(a[1]-b[1]),true);addObservationDate('emae',monthLabel(a[0]));
   setChart(3,{points:rows.slice(-12).map(x=>({v:Number(x[1])*100,f:x[0]})),bar:true,format:v=>v.toFixed(1)+'%',date:monthLabel,moreIsBetter:true});
  }catch(e){updateValue('emae','No disponible');setChart(3,null)}
 }
@@ -523,7 +593,7 @@ async function loadReserves(){
  try{
   const data=await fetchJSON(seriesUrl(id)),rows=data.data.filter(x=>Number.isFinite(Number(x[1])));
   const a=rows.at(-1),b=rows.at(-2);if(!a||!b)throw new Error('Sin datos');
-  updateValue('reserves','US$ '+number(a[1])+'M',Math.sign(a[1]-b[1]),a[1]>=b[1]);addObservationDate('reserves',dateLabel(a[0]));
+  updateValue('reserves','US$ '+number(a[1])+'M',Math.sign(a[1]-b[1]),true);addObservationDate('reserves',dateLabel(a[0]));
   setChart(4,{points:rows.slice(-30).map(x=>({v:Number(x[1]),f:x[0]})),bar:false,format:v=>number(v/1000)+'k',date:dayMonth,moreIsBetter:true});
  }catch(e){updateValue('reserves','No disponible');setChart(4,null)}
 }
@@ -535,7 +605,9 @@ async function loadBlueHistory(){
  }catch(e){setChart(0,null)}
 }
 renderTicker();
-Promise.allSettled([loadExchangeRates(),loadInflation(),loadRisk(),loadEmae(),loadReserves(),loadBlueHistory()]);
+loadExchangeRates();
+document.querySelectorAll('nav a').forEach(a=>new IntersectionObserver(([e])=>a.classList.toggle('active',e.isIntersecting),{rootMargin:'-40% 0px -55% 0px'}).observe(document.querySelector(a.getAttribute('href'))));
+Promise.allSettled([loadInflation(),loadRisk(),loadEmae(),loadReserves(),loadBlueHistory()]);
 </script>
 </body>
 </html>
