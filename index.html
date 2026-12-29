@@ -466,13 +466,11 @@ function fetchJSON(url){
   .catch(error=>{
    try{
     const raw=localStorage.getItem(cacheKey);
-    if(raw){
-     const parsed=JSON.parse(raw);
-     if(parsed&&parsed.data){$('cacheNotice').hidden=false;return parsed.data}
-    }
+    if(raw){const parsed=JSON.parse(raw);if(parsed&&parsed.data){$('cacheNotice').hidden=false;return parsed.data}}
    }catch(e){}
    throw error;
   });
+}
 function markUnavailable(keys){keys.forEach(k=>updateValue(k,'No disponible'))}
 
 function describeTrend(points,format,moreIsBetter){
