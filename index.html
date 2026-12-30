@@ -256,6 +256,15 @@ footer .footer-top{border-color:#ffffff26}
 .lead:hover .txt{transform:translateY(-6px)}.lead h2{font-size:clamp(23px,3.2vw,38px);margin-top:0}
 .side:hover h2{text-decoration:underline}.sides{display:grid;gap:26px}
 @media(max-width:760px){.front-grid{grid-template-columns:1fr}.lead .txt{margin:-32px 10px 0;padding:16px}}
+.kpis.macro{grid-template-columns:repeat(2,1fr)}
+.cols{margin-top:36px}
+.week{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
+.cifra{font:700 clamp(64px,9vw,112px)/1 var(--serif);color:var(--accent);margin:18px 0}
+.dato p{margin:0 0 6px;font-size:18px}.week small{display:block;color:var(--muted);font-size:12px;margin-top:14px}
+.agenda ul{list-style:none;padding:0;margin:18px 0 0;border-top:2px solid var(--ink)}
+.agenda li{display:grid;grid-template-columns:80px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line2)}
+.agenda time{font:500 15px var(--mono);color:var(--accent)}
+@media(max-width:760px){.week{grid-template-columns:1fr;gap:40px}}
 </style>
 </head>
 <body>
@@ -286,9 +295,28 @@ footer .footer-top{border-color:#ffffff26}
  <svg class="hm" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 33V13l13 15 13-15v20" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M11 39h26" stroke="#5ec0ee" stroke-width="1.2"/></svg>
  <h1>MARGEN</h1>
  <p class="tag">Economía y finanzas</p>
- <div class="hero-meta"><a class="button primary" href="#tablero">Indicadores</a><a class="button" href="#research">Publicaciones</a></div>
- <div class="cols"><a href="#tablero"><b>Indicadores</b>Tipo de cambio, precios, riesgo país, actividad y reservas.</a><a href="#herramientas"><b>Herramientas</b>Calculadora de inflación y conversor de monedas.</a><a href="#research"><b>Publicaciones</b>Notas e investigación económica.</a></div>
+ <div class="cols"><a href="#tablero"><b>Indicadores</b>Tipo de cambio, precios y riesgo país.</a><a href="#herramientas"><b>Herramientas</b>Calculadora de inflación y conversor de monedas.</a><a href="#research"><b>Publicaciones</b>Notas e investigación económica.</a></div>
  <p class="by">Dirigido por Marcos J. Ibáñez, economista · <a data-link="cv" href="cv.pdf" target="_blank" rel="noopener">CV</a> · <a data-link="linkedin" href="https://www.linkedin.com/in/ibzmarcos/" target="_blank" rel="noopener">LinkedIn</a></p>
+</div></section>
+
+<section id="semana"><div class="wrap week">
+ <div class="dato">
+  <h2 class="section-title">Dato de la semana</h2>
+  <p class="cifra">1,5%</p>
+  <p>La inflación de noviembre fue de 1,5%, por debajo del 2,2% de octubre.</p>
+  <p>En once meses acumuló 28,3%, y 31,9% en los últimos doce.</p>
+  <p>El dato de diciembre dirá si la desaceleración se sostiene.</p>
+  <small>Fuente: INDEC. Por Marcos J. Ibáñez, 30 de diciembre de 2026.</small>
+ </div>
+ <div class="agenda">
+  <h2 class="section-title">Agenda INDEC</h2>
+  <ul>
+   <li data-fecha="2027-01-14"><time>14 ene</time><span>Inflación (IPC) de diciembre</span></li>
+   <li data-fecha="2027-01-21"><time>21 ene</time><span>Actividad (EMAE) de noviembre</span></li>
+   <li data-fecha="2027-02-12"><time>12 feb</time><span>Inflación (IPC) de enero</span></li>
+  </ul>
+  <small>Fechas sujetas a cambios del organismo.</small>
+ </div>
 </div></section>
 
 <section id="tablero">
@@ -351,7 +379,7 @@ footer .footer-top{border-color:#ffffff26}
   <div class="section-head"><h2 class="section-title">Publicaciones</h2><span class="section-kicker">Análisis propio</span></div>
   <p class="section-intro">Investigaciones y notas sobre coyuntura macroeconómica, dinámica de precios, mercados y finanzas. Cada publicación debe explicitar sus fuentes, metodología y alcance.</p>
   <div class="lines">
-   <div><span>01</span><h3>Macroeconomía</h3><p>Actividad, sector externo y reservas.</p></div>
+   <div><span>01</span><h3>Macroeconomía</h3><p>Actividad y sector externo.</p></div>
    <div><span>02</span><h3>Precios</h3><p>Inflación y sus componentes.</p></div>
    <div><span>03</span><h3>Mercados</h3><p>Tipo de cambio y riesgo país.</p></div>
   </div>
@@ -395,6 +423,7 @@ const PUBLICATIONS=[];
 /* La primera de la lista es la nota principal de la portada. Para la foto agregá: imagen:'nota1.jpg' */
 
 const $=id=>document.getElementById(id);
+const pct=n=>Number(n).toLocaleString('es-AR',{minimumFractionDigits:1,maximumFractionDigits:1})+'%';
 const number=n=>Number(n).toLocaleString('es-AR',{maximumFractionDigits:0});
 const dateLabel=s=>new Date(String(s).length===10?s+'T00:00:00':s).toLocaleDateString('es-AR',{day:'2-digit',month:'2-digit',year:'numeric'});
 const monthLabel=s=>new Date(s+'T00:00:00').toLocaleDateString('es-AR',{month:'short',year:'numeric'});
@@ -423,7 +452,7 @@ function updateClock(){const d=new Date();$('dateLine').textContent='Argentina �
 updateClock();setInterval(updateClock,30000);
 
 if(PUBLICATIONS.length){
- const story=(p,i)=>`<a class="story ${i?'side':'lead'}" href="${p.url||'#research'}"><div class="pic"${p.imagen?` style="background-image:url('${p.imagen}')"`:''}></div><div class="txt"><h2><em>${p.categoria||'Informe'}</em> ${p.titulo||''}</h2>${i?'':`<p>${p.descripcion||''}</p>`}<small>por Marcos J. Ibáñez · ${p.fecha||''}</small></div></a>`;
+ const story=(p,i)=>`<a class="story ${i?'side':'lead'}" href="${p.url||'#research'}" ${p.url?'target="_blank" rel="noopener"':''}><div class="pic"${p.imagen?` style="background-image:url('${p.imagen}')"`:''}></div><div class="txt"><h2><em>${p.categoria||'Informe'}</em> ${p.titulo||''}</h2>${i?'':`<p>${p.descripcion||''}</p>`}<small>por Marcos J. Ibáñez · ${p.fecha||''}</small></div></a>`;
  const rest=PUBLICATIONS.slice(1,3);
  $('frontGrid').innerHTML=story(PUBLICATIONS[0],0)+(rest.length?`<div class="sides">${rest.map((p,i)=>story(p,i+1)).join('')}</div>`:'');
  $('frontGrid').classList.toggle('solo',!rest.length);$('portada').hidden=false;
@@ -437,12 +466,11 @@ $('researchList').innerHTML=PUBLICATIONS.length?PUBLICATIONS.map(p=>`
 const KPI=[
  ['official','Dólar oficial','Venta · DolarAPI'],['blue','Dólar blue','Venta · DolarAPI'],['mep','Dólar MEP','Venta · DolarAPI'],
  ['ccl','Contado con liquidación','Venta · DolarAPI'],['gap','Brecha blue / oficial','Cálculo propio'],
- ['inflation','Inflación mensual','INDEC · ArgentinaDatos'],['risk','Riesgo país','ArgentinaDatos'],
- ['emae','Actividad · EMAE','Variación interanual · INDEC'],['reserves','Reservas BCRA','datos.gob.ar · BCRA']
+ ['inflation','Inflación mensual','INDEC · ArgentinaDatos'],['risk','Riesgo país','ArgentinaDatos']
 ];
 const card=k=>`<article class="kpi" data-card="${k[0]}"><div class="kpi-label">${k[1]}</div><div class="kpi-value" data-value="${k[0]}">—</div><div class="kpi-source">${k[2]}</div></article>`;
 $('kpiGrid').innerHTML='<h3 class="group">Tipo de cambio</h3><div class="kpis fx">'+KPI.slice(0,5).map(card).join('')+'</div><h3 class="group">Macroeconomía y riesgo</h3><div class="kpis macro">'+KPI.slice(5).map(card).join('')+'</div>';
-const TICKER=[['official','Oficial'],['blue','Blue'],['mep','MEP'],['ccl','CCL'],['gap','Brecha'],['inflation','IPC mensual'],['risk','Riesgo país'],['emae','EMAE'],['reserves','Reservas']];
+const TICKER=[['official','Oficial'],['blue','Blue'],['mep','MEP'],['ccl','CCL'],['gap','Brecha'],['inflation','IPC mensual'],['risk','Riesgo país']];
 const values={},balance={};
 function renderTicker(){const line=TICKER.map(([k,label])=>`<span>${label} <b>${values[k]?.text||'cargando…'}</b></span>`).join('');$('tickerTrack').innerHTML=line+line}
 function updateValue(key,text,change=null,improves=null){
@@ -510,9 +538,7 @@ function drawChart(points,bar,format,formatDate,moreIsBetter){
 const chartSpecs=[
  {title:'Dólar blue',subtitle:'Pesos por dólar · últimos 30 registros',source:'Fuente: DolarAPI / ArgentinaDatos.',key:'blue'},
  {title:'Inflación mensual',subtitle:'Variación porcentual · últimos 12 meses',source:'Fuente: INDEC, vía ArgentinaDatos.',key:'inflation'},
- {title:'Riesgo país',subtitle:'Puntos básicos · últimos 90 registros',source:'Fuente: ArgentinaDatos.',key:'risk'},
- {title:'EMAE · variación interanual',subtitle:'Porcentaje · últimos 12 registros',source:'Fuente: INDEC, vía datos.gob.ar.',key:'emae'},
- {title:'Reservas internacionales',subtitle:'Serie publicada por BCRA · últimos 30 registros',source:'Fuente: BCRA, vía datos.gob.ar.',key:'reserves'}
+ {title:'Riesgo país',subtitle:'Puntos básicos · últimos 90 registros',source:'Fuente: ArgentinaDatos.',key:'risk'}
 ];
 const chartData=[];let chartIndex=0;
 function showChart(){
@@ -524,7 +550,7 @@ function showChart(){
  else drawChart(item.points,item.bar,item.format,item.date,item.moreIsBetter);
 }
 function setChart(i,item){chartData[i]=item;if(i===chartIndex)showChart()}
-$('chartTabs').innerHTML=['Dólar blue','Inflación','Riesgo país','Actividad','Reservas'].map(t=>`<button type="button" role="tab">${t}</button>`).join('');
+$('chartTabs').innerHTML=['Dólar blue','Inflación','Riesgo país'].map(t=>`<button type="button" role="tab">${t}</button>`).join('');
 [...$('chartTabs').children].forEach((el,i)=>el.addEventListener('click',()=>{chartIndex=i;showChart()}));
 showChart();
 
@@ -535,7 +561,7 @@ function calculateInflation(){
  if(!Number.isInteger(from)||!Number.isInteger(to))return;
  if(to<=from){$('inflationResult').textContent='Elegí un mes final posterior al mes inicial.';return}
  let factor=1;for(let i=from+1;i<=to;i++)factor*=1+inflationSeries[i].valor/100;
- $('inflationResult').innerHTML=`$${number(amount)} de ${monthLabel(inflationSeries[from].fecha)} equivalen a <strong>$${number(amount*factor)}</strong> en ${monthLabel(inflationSeries[to].fecha)}.<br><small>Inflación acumulada: ${((factor-1)*100).toFixed(1)}%</small>`;
+ $('inflationResult').innerHTML=`$${number(amount)} de ${monthLabel(inflationSeries[from].fecha)} equivalen a <strong>$${number(amount*factor)}</strong> en ${monthLabel(inflationSeries[to].fecha)}.<br><small>Inflación acumulada: ${pct((factor-1)*100)}</small>`;
 }
 function renderExchange(){
  const amount=Number($('exchangeAmount').value)||0,isUsd=$('exchangeDirection').value==='usd';
@@ -557,7 +583,7 @@ async function loadExchangeRates(){
    if(row&&Number.isFinite(row.venta)){quotes.sell[key]=row.venta;quotes.buy[key]=row.compra;updateValue(key,'$'+number(row.venta));if(row.fechaActualizacion)addObservationDate(key,dateLabel(row.fechaActualizacion))}
    else updateValue(key,'No disponible');
   }
-  if(quotes.sell.blue&&quotes.sell.official)updateValue('gap',((quotes.sell.blue/quotes.sell.official-1)*100).toFixed(1)+'%');
+  if(quotes.sell.blue&&quotes.sell.official)updateValue('gap',pct((quotes.sell.blue/quotes.sell.official-1)*100));
   else updateValue('gap','No disponible');
   renderExchange();
  }catch(e){markUnavailable(['official','blue','mep','ccl','gap']);$('exchangeResults').innerHTML='<p class="section-intro">No se pudieron obtener cotizaciones.</p>'}
@@ -569,9 +595,9 @@ async function loadInflation(){
   if(list.length<2)throw new Error('Serie insuficiente');
   inflationSeries=list.slice(-72);
   const last=inflationSeries.at(-1),previous=inflationSeries.at(-2);
-  updateValue('inflation',Number(last.valor).toFixed(1)+'%',Math.sign(last.valor-previous.valor),false);
+  updateValue('inflation',pct(last.valor),Math.sign(last.valor-previous.valor),false);
   addObservationDate('inflation',monthLabel(last.fecha));
-  setChart(1,{points:list.slice(-12).map(x=>({v:Number(x.valor),f:x.fecha})),bar:true,format:v=>v.toFixed(1)+'%',date:monthLabel,moreIsBetter:false});
+  setChart(1,{points:list.slice(-12).map(x=>({v:Number(x.valor),f:x.fecha})),bar:true,format:pct,date:monthLabel,moreIsBetter:false});
   const options=inflationSeries.map((x,i)=>`<option value="${i}">${monthLabel(x.fecha)}</option>`).join('');
   $('fromMonth').innerHTML=options;$('toMonth').innerHTML=options;
   $('fromMonth').value=Math.max(0,inflationSeries.length-13);$('toMonth').value=inflationSeries.length-1;calculateInflation();
@@ -612,15 +638,16 @@ async function loadBlueHistory(){
   setChart(0,{points:rows.map(x=>({v:Number(x.venta),f:x.fecha})),bar:false,format:v=>'$'+number(v),date:dayMonth,moreIsBetter:false});
  }catch(e){setChart(0,null)}
 }
+document.querySelectorAll('[data-fecha]').forEach(li=>{if(new Date(li.dataset.fecha+'T23:59:59')<new Date())li.remove()});
 renderTicker();
 loadExchangeRates();
 document.querySelectorAll('nav a').forEach(a=>new IntersectionObserver(([e])=>a.classList.toggle('active',e.isIntersecting),{rootMargin:'-40% 0px -55% 0px'}).observe(document.querySelector(a.getAttribute('href'))));
-Promise.allSettled([loadInflation(),loadRisk(),loadEmae(),loadReserves(),loadBlueHistory()]);
+Promise.allSettled([loadInflation(),loadRisk(),loadBlueHistory()]);
 setInterval(loadExchangeRates,15*60*1000);
 document.addEventListener('visibilitychange',()=>{
  if(document.visibilityState==='visible'){
   loadExchangeRates();
-  Promise.allSettled([loadInflation(),loadRisk(),loadEmae(),loadReserves(),loadBlueHistory()]);
+  Promise.allSettled([loadInflation(),loadRisk(),loadBlueHistory()]);
  }
 });
 </script>
